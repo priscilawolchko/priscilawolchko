@@ -5,16 +5,12 @@ Estudiante de la Tecnicatura Superior en Sistemas, enfocada en aprender, crecer 
 ## 🚀 Tecnologías y Herramientas
 
 ### 💻 Lenguajes de Programación
-<p align="left">
-  <img src="https://img.shields.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.shields.io/badge/Java-ED8B00?style=flat&logo=vlc&logoColor=white" alt="Java" />
-</p>
+* **Python**
+* **Java**
 
 ### 🗄️ Bases de Datos
-<p align="left">
-  <img src="https://img.shields.shields.io/badge/MySQL-00758F?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.shields.io/badge/SQL-CC2927?style=flat" alt="SQL" />
-</p>
+* **MySQL**
+* **SQL**
 
 ---
 
